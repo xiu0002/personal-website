@@ -1,0 +1,52 @@
+{
+  "professionalSkills": [
+    {
+      "name": "專案管理",
+      "level": 92
+    },
+    {
+      "name": "流程優化與文件設計",
+      "level": 88
+    },
+    {
+      "name": "需求分析與簡報提案",
+      "level": 86
+    },
+    {
+      "name": "跨部門協作推進",
+      "level": 90
+    }
+  ],
+  "softSkills": [
+    {
+      "name": "溝通協調",
+      "level": 95
+    },
+    {
+      "name": "問題拆解",
+      "level": 89
+    },
+    {
+      "name": "團隊引導",
+      "level": 84
+    },
+    {
+      "name": "時間管理",
+      "level": 87
+    }
+  ],
+  "toolsAndPlatforms": [
+    {
+      "name": "python",
+      "level": 90
+    },
+    {
+      "name": "Solidity",
+      "level": 72
+    },
+    {
+      "name": "codex",
+      "level": 94
+    }
+  ]
+}

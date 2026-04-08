@@ -1,0 +1,20 @@
+{
+  "email": "XXXXXXXX@gmail.com",
+  "phone": "+886 912 345 678",
+  "location": "雲林市，台灣",
+  "availability": "開放合作、專案邀約與履歷交流，若你想討論合作方式，歡迎直接來信或透過表單與我聯繫。",
+  "socials": [
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/"
+    },
+    {
+      "label": "Email",
+      "href": "mailto:hello@example.com"
+    }
+  ]
+}

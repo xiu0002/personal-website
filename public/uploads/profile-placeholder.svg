@@ -1,0 +1,17 @@
+<svg width="800" height="960" viewBox="0 0 800 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="960" rx="44" fill="#0F172A"/>
+  <rect x="36" y="36" width="728" height="888" rx="30" fill="url(#paint0_linear)"/>
+  <circle cx="400" cy="330" r="138" fill="#E2E8F0"/>
+  <path d="M206 708C206 600.857 292.857 514 400 514C507.143 514 594 600.857 594 708V794H206V708Z" fill="#E2E8F0"/>
+  <rect x="108" y="96" width="172" height="44" rx="22" fill="rgba(255,255,255,0.18)"/>
+  <text x="138" y="125" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="20" font-weight="700">PROFILE</text>
+  <text x="132" y="854" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="48" font-weight="700">Replace Me</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="76" y1="96" x2="730" y2="870" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#155E75"/>
+      <stop offset="0.52" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#312E81"/>
+    </linearGradient>
+  </defs>
+</svg>
+
